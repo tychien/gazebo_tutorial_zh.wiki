@@ -1,5 +1,7 @@
-# 安裝ros及gazebo
+# 系統設置及安裝
+[系統需求](https://bitbucket.org/osrf/vrx/wiki/system_requirements)
 
+* 一步一步執行下列指令
 ```bash
     $ sudo apt update
     $ sudo apt full-upgrade
@@ -33,3 +35,14 @@
     $ cd ~/vrx_ws
     $ catkin_make
 ```
+
+# 測試是否安裝成功
+* Source the VRX setup.bash file: 每次開新的terminal都要重新執行這行指令 
+```bash
+    $ source  ~/vrx_ws/devel/setup.bash
+```
+* Launch the VRX simulation with a simple world:
+```bash
+    $ roslaunch vrx_gazebo sandisland.launch
+```
+
