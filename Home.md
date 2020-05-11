@@ -1,11 +1,11 @@
 Welcome to the gazebo_tutorial_zh wiki!
 
-* [安裝gazebo](https://github.com/tychien/gazebo_tutorial_zh/wiki/安裝ros-gazebo)
+1.  [安裝gazebo](https://github.com/tychien/gazebo_tutorial_zh/wiki/安裝ros-gazebo)
 
-* [建立環境](https://github.com/tychien/gazebo_tutorial_zh/wiki/建立新環境)
+1.  [建立環境](https://github.com/tychien/gazebo_tutorial_zh/wiki/建立新環境)
 
-* [加入模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/加入模型)
+1. [加入模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/加入模型)
 
-* [生成Robot](https://github.com/tychien/gazebo_tutorial_zh/wiki/生成robot)
+1. [生成Robot](https://github.com/tychien/gazebo_tutorial_zh/wiki/生成robot)
 
-* [用SDF新建gazebo模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/用SDF新建gazebo模型)
+1. [用SDF新建gazebo模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/用SDF新建gazebo模型)
