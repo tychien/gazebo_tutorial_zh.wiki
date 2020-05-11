@@ -11,3 +11,5 @@
 * [用SDF新建gazebo模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/用SDF新建gazebo模型)
 
 * [用網格檔mesh-file生成gazebo模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/用網格檔mesh-file生成gazebo模型)
+
+* [用圖片檔當作gazebo模型的塗裝](https://github.com/tychien/gazebo_tutorial_zh/wiki/用圖片檔當作gazebo模型的塗裝)
