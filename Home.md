@@ -16,4 +16,4 @@ Welcome to the gazebo_tutorial_zh wiki!
 
 1. [用urdf檔新建robot](https://github.com/tychien/gazebo_tutorial_zh/wiki/用urdf檔新建robot)
 
-1. [用urdf檔新建robot](https://github.com/tychien/gazebo_tutorial_zh/wiki/用urdf檔新建robot)
+1. [用RVIZ視覺化URDF](https://github.com/tychien/gazebo_tutorial_zh/wiki/用RVIZ視覺化URDF)
