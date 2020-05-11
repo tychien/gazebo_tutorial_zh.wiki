@@ -7,3 +7,5 @@
 * [加入模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/加入模型)
 
 * [生成Robot](https://github.com/tychien/gazebo_tutorial_zh/wiki/生成robot)
+
+* [用SDF新建gazebo模型](https://github.com/tychien/gazebo_tutorial_zh/wiki/用SDF新建gazebo模型)
