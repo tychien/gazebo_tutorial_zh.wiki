@@ -67,7 +67,7 @@ $ touch model.config model.sdf
 </sdf>
 ```
 
-編輯empty_world
+編輯empty_world，新增一個model
 
 ```xml
 <include>
