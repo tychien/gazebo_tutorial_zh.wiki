@@ -72,7 +72,6 @@ $ touch model.config model.sdf
 ```xml
 <include>
   <uri>model://my1stmodel</uri>
-  <static>true</static>
   <pose>0 0 5 0 0 0</pose>
 </include>
 ```
